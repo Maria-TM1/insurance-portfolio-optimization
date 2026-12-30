@@ -1,0 +1,4 @@
+method,policies,margin_eur,stress_eur,Coastal_exposure_keur,Inland_exposure_keur,Urban_exposure_keur,feasible
+Margin only,C01 C02 C03 I01,1820.0,11100,320,135,90,False
+Risk-aware greedy,C01 I01,933.0,8550,210,135,90,True
+MILP,C02 C03 I01 U01,1674.0,8600,220,135,155,True
