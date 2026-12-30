@@ -1,0 +1,9 @@
+id,region,premium_eur,frequency,severity_eur,expense_eur,insured_value_keur,stress_claims_eur
+C01,Coastal,980,0.10,3500,100,100,3800
+C02,Coastal,790,0.08,3000,95,55,1300
+C03,Coastal,770,0.08,3100,90,55,1250
+I01,Inland,710,0.07,3100,90,65,1250
+I02,Inland,665,0.07,3000,85,55,1050
+U01,Urban,690,0.08,2700,90,65,1300
+U02,Urban,625,0.07,2700,88,60,1050
+U03,Urban,570,0.08,2700,85,50,1100
